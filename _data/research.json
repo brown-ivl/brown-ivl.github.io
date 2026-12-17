@@ -1,11 +1,11 @@
 [
     {
         "category": "Publications",
-        "year": 2026,
-        "dateOfPublication": "2026",
+        "year": 2027,
+        "dateOfPublication": "2027",
         "title": "OmniXRef: A Unified Framework for Multimodal Multi-Reference Video Editing",
         "authors": "Xiaoyan Cong, Tianyu Wang, Hyeonho Jeong, Zhifei Zhang, Yuqian Zhou, Yijun Li, Shaoteng Liu, Zhe Lin, Srinath Sridhar, Soo Ye Kim",
-        "journal": "ArXiv 2026",
+        "journal": "ICLR 2027",
         "projectPage": "https://oliver-cong02.github.io/OmniXRef.github.io/",
         "pdf": "https://arxiv.org/abs/2610.22744",
         "bibTex": "",
